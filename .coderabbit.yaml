@@ -1,0 +1,14 @@
+language: "en-US"
+reviews:
+  profile: "chill"
+  high_level_summary: true
+  assess_linked_issues: true
+  auto_review:
+    enabled: true
+    drafts: false
+  path_filters:
+    - "**/*"
+    - "!**/checkpoints/**"
+    - "!**/logs/**"
+    - "!**/*.pt"
+    - "!**/*.pth"
